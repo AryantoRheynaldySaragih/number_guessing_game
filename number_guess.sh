@@ -1,5 +1,7 @@
 #!/bin/bash
 # Number Guessing Game by Aryanto Rheynaldy Saragih
+
+echo "Number Guessing Game by Aryanto Rheynaldy Saragih"
 PSQL="psql --username=freecodecamp --dbname=number_guess -t --no-align -c"
 
 echo "Enter your username:"
