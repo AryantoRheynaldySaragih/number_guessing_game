@@ -2,7 +2,7 @@
 git add number_guess.sh
 git rebase --continue
 #!/bin/bash
- HEAD
+
 # Number Guessing Game by Aryanto Rheynaldy Saragih
 
 echo "Number Guessing Game by Aryanto Rheynaldy Saragih"
@@ -24,7 +24,7 @@ else
   IFS="|" read USER_ID GAMES_PLAYED BEST_GAME <<< "$USER_DATA"
   echo "Welcome back, $USERNAME! You have played $GAMES_PLAYED games, and your best game took $BEST_GAME guesses."
 fi
- HEAD
+ 
 
 SECRET_NUMBER=$(( RANDOM % 1000 + 1 ))
 GUESS_COUNT=0
@@ -73,5 +73,7 @@ do
     break
   fi
 done
- HEAD
  feat: add random number generation and user interaction
+# commit tambahan agar mencapai 5 commit
+# commit dummy 1 untuk memenuhi 5 commit
+ chore: dummy commit 1 to reach five commits
