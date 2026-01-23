@@ -1,9 +1,15 @@
+# selesaikan konflik, simpan
+git add number_guess.sh
+git rebase --continue
 #!/bin/bash
+ HEAD
 # Number Guessing Game by Aryanto Rheynaldy Saragih
 
 echo "Number Guessing Game by Aryanto Rheynaldy Saragih"
 PSQL="psql --username=freecodecamp --dbname=number_guess -t --no-align -c"
 
+PSQL="psql --username=freecodecamp --dbname=number_guess -t --no-align -c"
+ feat: add random number generation and user interaction
 echo "Enter your username:"
 read USERNAME
 
@@ -18,11 +24,17 @@ else
   IFS="|" read USER_ID GAMES_PLAYED BEST_GAME <<< "$USER_DATA"
   echo "Welcome back, $USERNAME! You have played $GAMES_PLAYED games, and your best game took $BEST_GAME guesses."
 fi
+ HEAD
 
 SECRET_NUMBER=$(( RANDOM % 1000 + 1 ))
 GUESS_COUNT=0
 echo "Guess the secret number between 1 and 1000:"
 
+
+SECRET_NUMBER=$(( RANDOM % 1000 + 1 ))
+GUESS_COUNT=0
+echo "Guess the secret number between 1 and 1000:"
+ feat: add random number generation and user interaction
 while true
 do
   read GUESS
@@ -61,4 +73,5 @@ do
     break
   fi
 done
-
+ HEAD
+ feat: add random number generation and user interaction
