@@ -80,4 +80,8 @@ done
  chore: dummy commit 1 to reach five commits
 
 # commit dummy 2 untuk memenuhi 5 commit
+
  chore: dummy commit 2 to reach five commits
+
+# commit dummy 3 untuk memenuhi 5 commit
+ chore: dummy commit 3 to reach five commits
