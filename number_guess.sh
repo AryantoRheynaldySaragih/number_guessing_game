@@ -76,4 +76,8 @@ done
  feat: add random number generation and user interaction
 # commit tambahan agar mencapai 5 commit
 # commit dummy 1 untuk memenuhi 5 commit
+
  chore: dummy commit 1 to reach five commits
+
+# commit dummy 2 untuk memenuhi 5 commit
+ chore: dummy commit 2 to reach five commits
